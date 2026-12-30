@@ -1,0 +1,27 @@
+Seed 78105 mode simulated wx
+BEGIN B0
+B0 PASS solution [ 'K00', 'K11', 'K22', 'K31' ] [ 'K00', 'K11', 'K31', 'K22' ]
+BEGIN P1
+P1 PASS [ 'K00', 'K11', 'K12', 'K13', 'K21' ] [ 'K22', 'K23', 'K31', 'K32', 'K33' ] refresh [ 'K00', 'K11', 'K12', 'K13', 'K20' ]
+BEGIN C1
+C1 PASS 409 OCCUPIED ARCHIVED STALE DUPLICATE, invalid 400, race 200/409, restart unchanged
+BEGIN C2
+C2 PASS dynamic overlap edges A 53 25 2026-10-12T12:35
+BEGIN M1
+CASE_SEED 78105
+M1 PASS X78105 v1 write -> v2 read -> v2 write -> v1 read, frozen tail, midnight
+BEGIN U1
+U1 PASS solution [ 'K00', 'K11', 'K31', 'K22' ] 2026-11-04T10:00 A
+BEGIN U2
+U2 conflict solution stack 2 calendar changed false
+U2 PASS conflict, retry, offline calendar, student switch 8
+BEGIN U3
+U3 change mid-read solution K00 K11 K12 K13 K21 K22 K23 K31 K32 K33
+U3 PASS refresh after crossing, stale edit, latest student wins
+BEGIN U4
+U4 PASS R78105 restart cursor, duplicate tap, restart read 2026-11-06T16:45
+BEGIN U5
+U5 PASS successful edit invalidates linked offline views
+BEGIN V1
+V1 volume 78105 1203 55 pages 558 ms
+PASS 11 contracts

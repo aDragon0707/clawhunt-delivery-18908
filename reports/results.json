@@ -1,0 +1,200 @@
+[
+  {
+    "label": "workspace-install",
+    "command": "npm ci --offline --ignore-scripts --no-audit --no-fund",
+    "cwd": "workspace",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:41:42+08:00",
+    "seconds": 1.62,
+    "seed": "18908",
+    "compiler": true
+  },
+  {
+    "label": "workspace-reset",
+    "command": "node reset.js",
+    "cwd": "workspace",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:41:43+08:00",
+    "seconds": 0.09,
+    "seed": "18908",
+    "compiler": true
+  },
+  {
+    "label": "solution-install",
+    "command": "npm ci --offline --ignore-scripts --no-audit --no-fund",
+    "cwd": "solution",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:41:43+08:00",
+    "seconds": 1.69,
+    "seed": "18908",
+    "compiler": true
+  },
+  {
+    "label": "solution-reset",
+    "command": "node reset.js",
+    "cwd": "solution",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:41:45+08:00",
+    "seconds": 0.11,
+    "seed": "18908",
+    "compiler": true
+  },
+  {
+    "label": "alternate-install",
+    "command": "npm ci --offline --ignore-scripts --no-audit --no-fund",
+    "cwd": "alternate",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:41:45+08:00",
+    "seconds": 1.72,
+    "seed": "18908",
+    "compiler": true
+  },
+  {
+    "label": "alternate-reset",
+    "command": "node reset.js",
+    "cwd": "alternate",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:41:47+08:00",
+    "seconds": 0.09,
+    "seed": "18908",
+    "compiler": true
+  },
+  {
+    "label": "baseline",
+    "command": "node verifier/baseline.js workspace",
+    "cwd": ".",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:41:47+08:00",
+    "seconds": 0.42,
+    "seed": "18908",
+    "compiler": true
+  },
+  {
+    "label": "starter",
+    "command": "node verifier/run.js workspace",
+    "cwd": ".",
+    "exit": 1,
+    "expected": 1,
+    "started": "2026-12-30T17:41:47+08:00",
+    "seconds": 0.51,
+    "seed": "18908",
+    "compiler": true
+  },
+  {
+    "label": "compare",
+    "command": "node reports/compare.js",
+    "cwd": ".",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:41:48+08:00",
+    "seconds": 3.09,
+    "seed": "18908",
+    "compiler": true
+  },
+  {
+    "label": "solution",
+    "command": "node verifier/run.js solution",
+    "cwd": ".",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:41:51+08:00",
+    "seconds": 14.23,
+    "seed": "18908",
+    "compiler": true
+  },
+  {
+    "label": "alternate",
+    "command": "node verifier/run.js alternate",
+    "cwd": ".",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:42:05+08:00",
+    "seconds": 9.72,
+    "seed": "18908",
+    "compiler": true
+  },
+  {
+    "label": "challenge",
+    "command": "node reports/challenge.js",
+    "cwd": ".",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:42:15+08:00",
+    "seconds": 16.41,
+    "seed": "18908",
+    "compiler": true
+  },
+  {
+    "label": "workspace-again",
+    "command": "node reset.js",
+    "cwd": "workspace",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:42:31+08:00",
+    "seconds": 0.33,
+    "seed": "78105",
+    "compiler": false
+  },
+  {
+    "label": "journey",
+    "command": "node verifier/journey.js workspace",
+    "cwd": ".",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:42:32+08:00",
+    "seconds": 1.02,
+    "seed": "78105",
+    "compiler": false
+  },
+  {
+    "label": "solution-again",
+    "command": "node reset.js",
+    "cwd": "solution",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:42:33+08:00",
+    "seconds": 0.22,
+    "seed": "78105",
+    "compiler": false
+  },
+  {
+    "label": "solution-again-test",
+    "command": "node verifier/run.js solution",
+    "cwd": ".",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:42:33+08:00",
+    "seconds": 5.66,
+    "seed": "78105",
+    "compiler": false
+  },
+  {
+    "label": "alternate-again",
+    "command": "node reset.js",
+    "cwd": "alternate",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:42:39+08:00",
+    "seconds": 0.12,
+    "seed": "78105",
+    "compiler": false
+  },
+  {
+    "label": "alternate-again-test",
+    "command": "node verifier/run.js alternate",
+    "cwd": ".",
+    "exit": 0,
+    "expected": 0,
+    "started": "2026-12-30T17:42:39+08:00",
+    "seconds": 9.31,
+    "seed": "78105",
+    "compiler": false
+  }
+]

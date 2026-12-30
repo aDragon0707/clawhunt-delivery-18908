@@ -1,0 +1,142 @@
+2026-12-30T10:17:19.796Z SDK 2.25.3
+2026-12-30T10:17:20.306Z service started 41808 {"reset":true}
+2026-12-30T10:17:24.339Z VIEW {"name":"01-first","path":"pages/board","student":"","error":"","rows":[["K00","2026-11-01T08:00","B"],["K11","2026-11-02T09:00","A"],["K12","2026-11-02T09:00","B"],["K13","2026-11-02T09:00","C"]]}
+2026-12-30T10:17:24.908Z 01-first client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:17:24.922Z tap #more 
+2026-12-30T10:17:25.845Z VIEW {"name":"02-more","path":"pages/board","student":"","error":"","rows":[["K00","2026-11-01T08:00","B"],["K11","2026-11-02T09:00","A"],["K12","2026-11-02T09:00","B"],["K13","2026-11-02T09:00","C"],["K21","2026-11-02T10:00","A"],["K22","2026-11-02T11:00","B"],["K23","2026-11-02T12:00","C"],["K31","2026-11-03T09:00","A"]]}
+2026-12-30T10:17:26.379Z 02-more client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:17:26.390Z tap [data-index='5'] 
+2026-12-30T10:17:27.672Z change #date 2026-11-04
+2026-12-30T10:17:28.110Z change #time 10:00
+2026-12-30T10:17:28.638Z change #room 0
+2026-12-30T10:17:29.541Z VIEW {"name":"03-edit","path":"pages/editor","error":"","draft":["光影实验","2026-11-04","10:00","A"]}
+2026-12-30T10:17:30.083Z 03-edit client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:17:30.096Z tap #save 
+2026-12-30T10:17:30.586Z tap #more 
+2026-12-30T10:17:31.528Z VIEW {"name":"04-last","path":"pages/board","student":"","error":"","rows":[["K00","2026-11-01T08:00","B"],["K11","2026-11-02T09:00","A"],["K12","2026-11-02T09:00","B"],["K13","2026-11-02T09:00","C"],["K21","2026-11-02T10:00","A"],["K23","2026-11-02T12:00","C"],["K31","2026-11-03T09:00","A"],["K32","2026-11-03T09:00","B"],["K33","2026-11-03T09:00","C"],["K22","2026-11-04T10:00","A"]]}
+2026-12-30T10:17:32.234Z 04-last client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:17:32.250Z tap #calendar 
+2026-12-30T10:17:33.883Z service stopped
+2026-12-30T10:17:34.117Z service started 41808 {"reset":false}
+2026-12-30T10:17:34.170Z tap #refresh 
+2026-12-30T10:17:34.647Z /v2/lessons read 200 ["K00","K11","K31","K22"]
+2026-12-30T10:17:35.131Z VIEW {"name":"05-calendar","path":"pages/calendar","student":"S1","error":"","rows":[["K00","2026-11-01T08:00","B"],["K11","2026-11-02T09:00","A"],["K31","2026-11-03T09:00","A"],["K22","2026-11-04T10:00","A"]]}
+2026-12-30T10:17:35.750Z 05-calendar client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:17:35.751Z PASS journey and restart
+2026-12-30T10:17:35.764Z service stopped
+2026-12-30T10:17:35.955Z service started 41808 {"reset":true}
+2026-12-30T10:17:39.548Z /v1/move {"id":"K33","start":"2026-11-02T08:00","room":"C"} 200 K33
+2026-12-30T10:17:39.594Z tap #more 
+2026-12-30T10:17:40.083Z tap #more 
+2026-12-30T10:17:41.006Z VIEW {"name":"06-snapshot","path":"pages/board","student":"","error":"","rows":[["K00","2026-11-01T08:00","B"],["K11","2026-11-02T09:00","A"],["K12","2026-11-02T09:00","B"],["K13","2026-11-02T09:00","C"],["K21","2026-11-02T10:00","A"],["K22","2026-11-02T11:00","B"],["K23","2026-11-02T12:00","C"],["K31","2026-11-03T09:00","A"],["K32","2026-11-03T09:00","B"],["K33","2026-11-03T09:00","C"]]}
+2026-12-30T10:17:41.536Z 06-snapshot client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:17:41.550Z tap #refresh 
+2026-12-30T10:17:42.456Z VIEW {"name":"07-refresh","path":"pages/board","student":"","error":"","rows":[["K00","2026-11-01T08:00","B"],["K33","2026-11-02T08:00","C"],["K11","2026-11-02T09:00","A"],["K12","2026-11-02T09:00","B"],["K13","2026-11-02T09:00","C"],["K21","2026-11-02T10:00","A"],["K22","2026-11-02T11:00","B"],["K23","2026-11-02T12:00","C"],["K31","2026-11-03T09:00","A"],["K32","2026-11-03T09:00","B"]]}
+2026-12-30T10:17:43.036Z 07-refresh client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:17:43.044Z service stopped
+2026-12-30T10:17:43.227Z service started 41808 {"reset":true}
+2026-12-30T10:17:46.703Z /v2/lessons read 200 ["K00","K11","K12","K13","K21"]
+2026-12-30T10:17:46.716Z /v2/lessons {"id":"K20","room":"B","start":"2026-11-02T10:00","title":"陶艺","student":"S3","minutes":45} 200 K20
+2026-12-30T10:17:46.723Z /v2/lessons read 200 ["K22","K23","K31","K32","K33"]
+2026-12-30T10:17:46.742Z /v2/lessons read 200 ["K00","K11","K12","K13","K20"]
+2026-12-30T10:17:46.747Z /v2/lessons read 200 ["K21","K22","K23","K31","K32"]
+2026-12-30T10:17:46.772Z tap #more 
+2026-12-30T10:17:47.227Z tap #more 
+2026-12-30T10:17:47.676Z tap #refresh 
+2026-12-30T10:17:48.589Z VIEW {"name":"08-insertion","path":"pages/board","student":"","error":"","rows":[["K00","2026-11-01T08:00","B"],["K11","2026-11-02T09:00","A"],["K12","2026-11-02T09:00","B"],["K13","2026-11-02T09:00","C"],["K20","2026-11-02T10:00","B"],["K21","2026-11-02T10:00","A"],["K22","2026-11-02T11:00","B"],["K23","2026-11-02T12:00","C"],["K31","2026-11-03T09:00","A"],["K32","2026-11-03T09:00","B"],["K33","2026-11-03T09:00","C"]]}
+2026-12-30T10:17:49.106Z 08-insertion client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:17:49.107Z PASS frozen pages, v1 move, equal timestamp insert
+2026-12-30T10:17:49.117Z service stopped
+2026-12-30T10:17:49.295Z service started 41808 {"reset":true}
+2026-12-30T10:17:52.605Z /v2/lessons read 200 ["K00","K11","K22","K31"]
+2026-12-30T10:17:52.621Z tap #more 
+2026-12-30T10:17:53.083Z tap [data-index='5'] 
+2026-12-30T10:17:54.390Z change #time 09:30
+2026-12-30T10:17:54.838Z change #room 0
+2026-12-30T10:17:55.280Z tap #save 
+2026-12-30T10:17:55.750Z /v2/lessons read 200 ["K00","K11","K22","K31"]
+2026-12-30T10:17:56.215Z VIEW {"name":"09-conflict","path":"pages/editor","error":"教室冲突，请换时段","draft":["光影实验","2026-11-02","09:30","A"]}
+2026-12-30T10:17:56.826Z 09-conflict client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:17:56.839Z change #time 13:15
+2026-12-30T10:17:57.279Z service stopped
+2026-12-30T10:17:57.291Z tap #save 
+2026-12-30T10:17:59.939Z VIEW {"name":"10-offline","path":"pages/editor","error":"未能同步，请重试","draft":["光影实验","2026-11-02","13:15","A"]}
+2026-12-30T10:18:00.392Z 10-offline client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:18:00.503Z service started 41808 {"reset":false}
+2026-12-30T10:18:00.524Z /v2/lessons read 200 ["K00","K11","K22","K31"]
+2026-12-30T10:18:00.535Z tap #save 
+2026-12-30T10:18:00.974Z /v2/lessons read 200 ["K00","K11","K22","K31"]
+2026-12-30T10:18:00.984Z tap #calendar 
+2026-12-30T10:18:03.027Z VIEW {"name":"11-restored","path":"pages/calendar","student":"S1","error":"","rows":[["K00","2026-11-01T08:00","B"],["K11","2026-11-02T09:00","A"],["K22","2026-11-02T13:15","A"],["K31","2026-11-03T09:00","A"]]}
+2026-12-30T10:18:03.365Z 11-restored client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:18:03.371Z service stopped
+2026-12-30T10:18:03.381Z tap #refresh 
+2026-12-30T10:18:06.133Z VIEW {"name":"12-cached","path":"pages/calendar","student":"S1","error":"连接失败 · 仅显示上次同步结果","rows":[["K00","2026-11-01T08:00","B"],["K11","2026-11-02T09:00","A"],["K22","2026-11-02T13:15","A"],["K31","2026-11-03T09:00","A"]]}
+2026-12-30T10:18:06.660Z 12-cached client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:18:06.672Z change #student 1
+2026-12-30T10:18:09.289Z VIEW {"name":"13-no-cross-cache","path":"pages/calendar","student":"S2","error":"连接失败 · 仅显示上次同步结果","rows":[]}
+2026-12-30T10:18:09.828Z 13-no-cross-cache client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:18:09.987Z service started 41808 {"reset":false}
+2026-12-30T10:18:09.999Z tap #refresh 
+2026-12-30T10:18:10.910Z VIEW {"name":"14-s2","path":"pages/calendar","student":"S2","error":"","rows":[["K12","2026-11-02T09:00","B"],["K21","2026-11-02T10:00","A"],["K32","2026-11-03T09:00","B"]]}
+2026-12-30T10:18:11.389Z 14-s2 client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:18:11.390Z PASS conflict and network recovery
+2026-12-30T10:18:11.399Z service stopped
+2026-12-30T10:18:11.512Z service started 41808 {"reset":true}
+2026-12-30T10:18:14.898Z tap #calendar 
+2026-12-30T10:18:18.432Z tap #more 
+2026-12-30T10:18:18.869Z tap [data-index='5'] 
+2026-12-30T10:18:20.179Z /v1/move {"id":"K22","start":"2026-11-02T11:30","room":"B"} 200 K22
+2026-12-30T10:18:20.201Z tap #save 
+2026-12-30T10:18:21.133Z VIEW {"name":"15-stale","path":"pages/editor","error":"课程已变更，请返回重新选择","draft":["光影实验","2026-11-02","11:00","B"]}
+2026-12-30T10:18:21.667Z 15-stale client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:18:23.919Z tap [data-index='5'] 
+2026-12-30T10:18:25.222Z change #date 2026-11-05
+2026-12-30T10:18:25.655Z change #time 14:30
+2026-12-30T10:18:26.137Z change #room 1
+2026-12-30T10:18:26.572Z tap #save 
+2026-12-30T10:18:27.025Z service stopped
+2026-12-30T10:18:27.042Z tap #calendar 
+2026-12-30T10:18:30.770Z VIEW {"name":"16-invalidated","path":"pages/calendar","student":"S1","error":"连接失败 · 仅显示上次同步结果","rows":[]}
+2026-12-30T10:18:31.064Z 16-invalidated client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:18:31.160Z service started 41808 {"reset":false}
+2026-12-30T10:18:31.170Z tap #refresh 
+2026-12-30T10:18:32.094Z VIEW {"name":"17-final","path":"pages/calendar","student":"S1","error":"","rows":[["K00","2026-11-01T08:00","B"],["K11","2026-11-02T09:00","A"],["K31","2026-11-03T09:00","A"],["K22","2026-11-05T14:30","B"]]}
+2026-12-30T10:18:32.471Z 17-final client 1878 1500
+partial viewport, top excluded
+(563, 771)
+2026-12-30T10:18:32.471Z PASS stale rejection and post-commit cache
+2026-12-30T10:18:32.471Z PASS run all
+2026-12-30T10:18:32.478Z service stopped

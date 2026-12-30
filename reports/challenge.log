@@ -1,0 +1,9 @@
+empty exit 1 stage undefined FAIL missing server.js
+starter exit 1 stage BEGIN P1 FAIL /v2/lessons?limit=5&cursor= {"code":"NOT_FOUND"}
+only-ui exit 1 stage BEGIN P1 FAIL /v2/lessons?limit=5&cursor= {"code":"NOT_FOUND"}
+hardcoded seed only exit 1 stage BEGIN C2 FAIL /v2/move {"code":"MISSING"}
+exact-time only exit 1 stage BEGIN C1 FAIL /v2/move {"revision":1,"id":"K22","title":"光影实验","room":"A","start":"2026-11-02T09:30","minutes":60,"student"
+live offset exit 1 stage BEGIN P1 FAIL Expected values to be strictly deep-equal:
+dead button exit 1 stage BEGIN U1 FAIL p[(control.bindtap || control.bindchange)] is not a function
+memory-only exit 1 stage BEGIN B0 FAIL Expected values to be strictly equal:
+PASS negative controls

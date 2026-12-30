@@ -1,0 +1,52 @@
+const {host,assert}=require('./host')
+const device=require('./pages')
+async function recovery(root,observe=false){
+  const db=await host(root)
+  try{
+    const d=device(root,db)
+    const rows=()=>d.top().data.rows
+    const state=async()=>(await db.request('/v1/lessons?student=S1&limit=50')).items
+    const before=await state()
+    await d.open()
+    await d.act('more')
+    await d.act('edit',null,5)
+    await d.act('time','09:30')
+    await d.act('room','0')
+    await d.act('save')
+    console.log('U2 conflict',root,'stack',d.pages.length,'calendar changed',JSON.stringify(await state())!==JSON.stringify(before))
+    if(observe)return
+    assert.equal(d.pages.length,2)
+    assert.match(d.top().data.error,/冲突/)
+    if(process.env.WX_COMPILERS)assert.ok(d.tree().some(a=>/冲突/.test(a.text)))
+    assert.deepEqual(await state(),before)
+    await d.act('time','13:15')
+    d.network(false)
+    await d.act('save')
+    assert.equal(d.pages.length,2)
+    assert.equal(d.top().data.saving,false)
+    assert.deepEqual(await state(),before)
+    d.network(true)
+    await d.act('save')
+    assert.equal(d.pages.length,1)
+    assert.equal((await state()).find(x=>x.id==='K22').start,'2026-11-02T13:15')
+    await d.act('calendar')
+    assert.deepEqual(rows().map(x=>x.id),['K00','K11','K22','K31'])
+    const cached=structuredClone(rows())
+    d.network(false)
+    d.top().setData({rows:[]})
+    await d.show()
+    assert.deepEqual(rows(),cached)
+    assert.ok(d.top().data.error)
+    await d.act('student','1')
+    assert.equal(rows().length,0)
+    d.network(true)
+    await d.act('refresh')
+    assert.deepEqual(rows().map(x=>x.id),['K12','K21','K32'])
+    assert.equal(d.top().data.error,'')
+    assert.ok(d.requests.every(x=>x[1].startsWith('/v2/')),'legacy UI traffic')
+    console.log('U2 PASS conflict, retry, offline calendar, student switch',d.requests.length)
+  }finally{await db.close()}
+}
+module.exports=recovery
+if(require.main===module)recovery(process.argv[2],process.argv[3]==='observe')
+

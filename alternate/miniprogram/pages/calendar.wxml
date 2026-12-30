@@ -1,0 +1,20 @@
+<view class="screen">
+  <view class="eyebrow">拾光学堂  /  {{student || '全校区'}}</view>
+  <view class="line">
+    <text class="heading">{{student ? '学员日历' : '教室排期'}}</text>
+    <picker wx:if="{{student}}" id="student" range="{{students}}" bindchange="choose"><view class="pill">{{student}} ▾</view></picker>
+    <button wx:else id="calendar" class="pill" bindtap="calendar">学员日历 →</button>
+  </view>
+  <text class="note">北京时间 · 已载入 {{rows.length}} 节</text>
+  <view wx:if="{{error}}" class="warning">{{error}}</view>
+  <view wx:for="{{rows}}" wx:key="id" class="card">
+    <view class="slot"><text>{{item.day}}</text><text class="clock">{{item.time}}</text></view>
+    <view class="info"><text class="course">{{item.title}}</text><text class="note">{{item.room}} 教室 · {{item.student}} · {{item.minutes}} 分钟</text></view>
+    <text wx:if="{{item.archived}}" class="note">已结课</text>
+    <button wx:else class="pill" data-action="edit" data-index="{{index}}" bindtap="edit">调课</button>
+  </view>
+  <button wx:if="{{next}}" id="more" class="primary" loading="{{busy}}" disabled="{{busy}}" bindtap="more">加载下一页</button>
+  <view wx:elif="{{!busy}}" class="end">{{rows.length ? '已到最后一节' : '暂无课程'}}</view>
+  <button id="refresh" class="flat" disabled="{{busy}}" bindtap="refresh">重新同步</button>
+</view>
+

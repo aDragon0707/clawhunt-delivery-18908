@@ -1,0 +1,13 @@
+path,origin,method,license_basis,training,evaluation,analysis,adaptation
+workspace/,synthetic original,AI generated starter,RIGHTS.md,permitted for client,permitted for client,permitted for client,permitted for client
+solution/,workspace,AI migration,RIGHTS.md,permitted for client,permitted for client,permitted for client,permitted for client
+alternate/,solution,AI alternative algorithms,RIGHTS.md,permitted for client,permitted for client,permitted for client,permitted for client
+fixtures/,synthetic,fictional courses and students,RIGHTS.md,permitted for client,permitted for client,permitted for client,permitted for client
+verifier/,task contracts,AI generated same session,RIGHTS.md,permitted for client,permitted for client,permitted for client,permitted for client
+reports/,local runs,AI test scripts and observed logs,RIGHTS.md,permitted for client,permitted for client,permitted for client,permitted for client
+root documents,task requirements,AI authored notes,RIGHTS.md,permitted for client,permitted for client,permitted for client,permitted for client
+Node.js and npm,https://nodejs.org/,runtime only not redistributed,see LICENSES.md,excluded,excluded,excluded,excluded
+Weixin DevTools,https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html,external tools only not redistributed,see LICENSES.md,excluded,excluded,excluded,excluded
+ACCEPTANCE_REVIEW.md,Technical review,Gemini-assisted,RIGHTS.md,permitted for client,permitted for client,permitted for client,permitted for client
+native/,Local Weixin DevTools test of synthetic scenarios,"test harness, config, logs, screenshots and documentation",RIGHTS.md,permitted for client,permitted for client,permitted for client,permitted for client
+Python and Pillow,https://python.org/ and https://python-pillow.org/,"optional capture tools only, not redistributed",upstream terms,excluded,excluded,excluded,excluded

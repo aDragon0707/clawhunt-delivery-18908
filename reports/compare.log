@@ -1,0 +1,17 @@
+WX compiler output lengths 50130 1701
+U1 PASS workspace [ 'K00', 'K11', 'K31', 'K22' ] 2026-11-04T10:00 A
+WX compiler output lengths 50130 1701
+U2 conflict workspace stack 1 calendar changed true
+WX compiler output lengths 50130 1701
+U3 change mid-read workspace K00 K11 K12 K13 K13 K21 K22 K23 K31 K32
+WX compiler output lengths 50130 1701
+U1 PASS solution [ 'K00', 'K11', 'K31', 'K22' ] 2026-11-04T10:00 A
+WX compiler output lengths 50130 1701
+U2 conflict solution stack 2 calendar changed false
+WX compiler output lengths 50130 1701
+U3 change mid-read solution K00 K11 K12 K13 K21 K22 K23 K31 K32 K33
+WX compiler output lengths 50130 1701
+U1 PASS .rollback-rBD3QF [ 'K00', 'K11', 'K31', 'K22' ] 2026-11-04T10:00 A
+WX compiler output lengths 50130 1701
+U2 conflict .rollback-rBD3QF stack 2 calendar changed false
+rollback via v1 adapter tested with upgraded service

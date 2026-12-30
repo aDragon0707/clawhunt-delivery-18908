@@ -1,0 +1,12 @@
+{
+  "name": "shiguang-course",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "reset": "node reset.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

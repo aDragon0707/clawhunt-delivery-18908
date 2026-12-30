@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/board",
+    "pages/calendar",
+    "pages/editor"
+  ],
+  "window": {
+    "navigationBarTitleText": "拾光 · 教务",
+    "navigationBarBackgroundColor": "#f4f5ef",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f4f5ef"
+  },
+  "sitemapLocation": "sitemap.json"
+}

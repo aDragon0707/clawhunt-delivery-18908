@@ -1,0 +1,8 @@
+Seed 18908 mode compiled templates + simulated wx
+BEGIN B0
+B0 PASS workspace [ 'K00', 'K11', 'K22', 'K31' ] [ 'K00', 'K11', 'K31', 'K22' ]
+BEGIN P1
+FAIL /v2/lessons?limit=5&cursor= {"code":"NOT_FOUND"}
+
+404 !== 200
+

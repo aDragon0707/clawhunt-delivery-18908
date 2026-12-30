@@ -1,0 +1,12 @@
+{
+  "appid": "touristappid",
+  "projectname": "shiguang-course",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "miniprogram/",
+  "setting": {
+    "urlCheck": false,
+    "es6": false,
+    "minified": false
+  },
+  "libVersion": "2.25.3"
+}

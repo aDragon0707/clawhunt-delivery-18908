@@ -1,0 +1,6 @@
+const fs=require('node:fs')
+const path=require('node:path')
+const source=path.resolve(__dirname,'../fixtures/seed.json')
+const dest=path.resolve(__dirname,'local.json')
+fs.copyFileSync(source,dest)
+console.log('local.json reset',JSON.parse(fs.readFileSync(dest)).lessons.length)

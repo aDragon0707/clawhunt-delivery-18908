@@ -1,0 +1,90 @@
+{
+  "school": "拾光学堂",
+  "lessons": [
+    {
+      "id": "K33",
+      "title": "丝网印刷",
+      "room": "C",
+      "start": "2026-11-03T09:00",
+      "minutes": 60,
+      "student": "S3"
+    },
+    {
+      "id": "K32",
+      "title": "声音采集",
+      "room": "B",
+      "start": "2026-11-03T09:00",
+      "minutes": 60,
+      "student": "S2"
+    },
+    {
+      "id": "K31",
+      "title": "野外写生",
+      "room": "A",
+      "start": "2026-11-03T09:00",
+      "minutes": 60,
+      "student": "S1"
+    },
+    {
+      "id": "K23",
+      "title": "剧本创作",
+      "room": "C",
+      "start": "2026-11-02T12:00",
+      "minutes": 60,
+      "student": "S3"
+    },
+    {
+      "id": "K22",
+      "title": "光影实验",
+      "room": "B",
+      "start": "2026-11-02T11:00",
+      "minutes": 60,
+      "student": "S1"
+    },
+    {
+      "id": "K21",
+      "title": "木工基础",
+      "room": "A",
+      "start": "2026-11-02T10:00",
+      "minutes": 60,
+      "student": "S2"
+    },
+    {
+      "id": "K13",
+      "title": "合唱排练",
+      "room": "C",
+      "start": "2026-11-02T09:00",
+      "minutes": 60,
+      "student": "S3"
+    },
+    {
+      "id": "K12",
+      "title": "水彩练习",
+      "room": "B",
+      "start": "2026-11-02T09:00",
+      "minutes": 60,
+      "student": "S2"
+    },
+    {
+      "id": "K11",
+      "title": "自然观察",
+      "room": "A",
+      "start": "2026-11-02T09:00",
+      "minutes": 60,
+      "student": "S1"
+    },
+    {
+      "id": "K00",
+      "title": "古诗赏读",
+      "room": "B",
+      "start": "2026-11-01T08:00",
+      "minutes": 60,
+      "student": "S1",
+      "archived": true,
+      "legacy": {
+        "term": "秋季",
+        "note": "已结课"
+      }
+    }
+  ]
+}

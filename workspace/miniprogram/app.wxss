@@ -1,0 +1,19 @@
+page{background:#f4f5ef;color:#173d36;font-size:28rpx}
+.screen{padding:44rpx 30rpx 80rpx}
+.eyebrow{color:#427664;letter-spacing:4rpx;font-size:24rpx;margin-bottom:14rpx}
+.heading{font-size:54rpx;font-weight:700;margin-bottom:14rpx}
+.line,.card{display:flex;align-items:center;justify-content:space-between}
+.card{margin:22rpx 0;padding:30rpx 22rpx;background:#fff;border-radius:22rpx}
+.slot,.info{display:flex;flex-direction:column}
+.slot{font-size:23rpx;color:#287963;border-right:2rpx solid #dde8df;padding-right:18rpx}
+.clock{font-size:36rpx;font-weight:bold}
+.info{flex:1;padding:0 16rpx}
+.course{font-size:30rpx;font-weight:bold;margin-bottom:6rpx}
+.note,.end{font-size:23rpx;color:#5b706b}
+.end{text-align:center;margin:42rpx 0}
+button::after{border:0}
+button.pill,.pill{width:auto;margin:0;padding:0 20rpx;line-height:68rpx;background:#e1f3e9;color:#18644f;border-radius:36rpx;font-size:26rpx}
+button.primary,button.flat{width:100%;margin-top:28rpx;font-size:30rpx;border-radius:22rpx}
+.primary{color:white;background:#12604e}
+.flat{color:#12604e;background:transparent}
+.warning{padding:20rpx;background:#ffecd6;color:#873510;border-radius:14rpx;margin:18rpx 0}

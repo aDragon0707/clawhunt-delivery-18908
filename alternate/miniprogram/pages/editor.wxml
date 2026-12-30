@@ -1,0 +1,11 @@
+<view class="screen">
+  <view class="eyebrow">调整课程  /  北京时间</view>
+  <view class="heading">{{title}}</view>
+  <picker id="date" mode="date" value="{{day}}" bindchange="date"><view class="card line">上课日期 <text>{{day}} ▾</text></view></picker>
+  <picker id="time" mode="time" value="{{time}}" bindchange="time"><view class="card line">开始时间 <text>{{time}} ▾</text></view></picker>
+  <picker id="room" range="{{rooms}}" value="{{roomIndex}}" bindchange="room"><view class="card line">上课教室 <text>{{room}} 教室 ▾</text></view></picker>
+  <view class="note">保留原有课时长度，保存后同步学员日历。</view>
+  <view wx:if="{{error}}" class="warning">{{error}}</view>
+  <button id="save" class="primary" loading="{{saving}}" disabled="{{saving}}" bindtap="save">确认调课</button>
+</view>
+
